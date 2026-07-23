@@ -1,0 +1,63 @@
+BEST PRACTICE: Technical Skills Highlighting
+
+OVERVIEW:
+Technical skills are the core currency of tech resumes. HR recruiters and ATS systems scan for specific skills in the first 10 seconds. Your resume must clearly communicate which technologies, programming languages, frameworks, and tools you have proficiency in.
+
+KEY PRINCIPLES:
+
+1. EXPLICIT SKILL NAMES
+- Use the exact names of technologies and frameworks. Don't use vague terms like "programming" or "software."
+- ✓ CORRECT: Python, React, PostgreSQL, AWS Lambda, Docker
+- ✗ WRONG: "programming languages", "web frameworks", "databases"
+- The ATS system searches for specific skill keywords. Using generic terms means the resume won't match job descriptions.
+
+2. PLACEMENT STRATEGY
+- Create a dedicated "Technical Skills" section near the top of your resume (after summary if you have one).
+- Group skills by category: Languages, Frameworks, Databases, Cloud Platforms, Tools, Methodologies
+- Example structure:
+  * Languages: Python, JavaScript, Java, SQL, Go
+  * Frontend Frameworks: React, Vue.js, Angular, Next.js
+  * Backend Frameworks: Django, FastAPI, Spring Boot, Node.js
+  * Databases: PostgreSQL, MongoDB, Redis, Elasticsearch
+  * Cloud Platforms: AWS (EC2, Lambda, S3), Google Cloud, Azure
+  * DevOps & Tools: Docker, Kubernetes, CI/CD, Git, Jenkins
+
+3. MATCH JOB DESCRIPTION
+- Extract technical skills from the job posting you're targeting.
+- Reorganize your skills section to put the most relevant skills first.
+- If the job emphasizes "React and TypeScript", prioritize these above other frameworks.
+- ATS systems often score resumes based on skill overlap with the job description.
+
+4. DEPTH INDICATORS
+- When possible, include years of experience or proficiency level.
+- ✓ BETTER: "Python (5+ years), React (3+ years), AWS (2+ years)"
+- Show that you have substantial experience with core technologies.
+
+5. CONTEXT IN EXPERIENCE SECTION
+- Don't just list skills in isolation; demonstrate them in project descriptions.
+- Example: Instead of listing "React" alone, write:
+  "Built responsive customer dashboard using React, Redux, and TypeScript, increasing user engagement by 40%"
+- This gives skills context and proves you've applied them in real scenarios.
+
+6. AVOID OVERSTATEMENT
+- Only list skills you can confidently explain in an interview.
+- Recruiters verify technical depth; claiming expertise in 20+ languages appears inflated.
+- ✓ BETTER: "Proficient in: Python, JavaScript, SQL; Familiar with: Rust, Go"
+- This honesty builds credibility.
+
+COMMON MISTAKES:
+
+❌ Listing skills with no context or achievement associated
+❌ Using skill names inconsistently (e.g., "React" vs "ReactJS" vs "React.js")
+❌ Omitting newer/trendy skills that match the job description
+❌ Grouping unrelated skills together without categories
+❌ Including outdated technologies that aren't relevant to target roles
+
+ACTION ITEMS FOR RESUME OPTIMIZATION:
+
+1. Extract all technical skills from your last 3 job descriptions or project experiences
+2. Compare with target job descriptions to identify gaps
+3. Reorganize your skills section to lead with job-relevant technologies
+4. Add proficiency levels or years of experience where applicable
+5. Ensure each skill in your experience section has an associated achievement or project
+6. Use consistent terminology (check if company uses "React" or "ReactJS")

@@ -1,0 +1,132 @@
+BEST PRACTICE: Resume Formatting and Structure
+
+OVERVIEW:
+Your resume has 6 seconds to make an impression. 80% of that time is spent scanning for structure and key information. Proper formatting ensures recruiters and ATS systems find what they need quickly, and your resume doesn't get filtered out for technical reasons.
+
+KEY PRINCIPLES:
+
+1. STANDARD STRUCTURE & SECTION ORDER
+- Recruiters expect a consistent format. Non-standard resumes often get rejected.
+- Recommended order:
+  1. Header (name, contact info, LinkedIn, GitHub)
+  2. Professional Summary or Objective (optional, 2-3 lines)
+  3. Technical Skills (if tech role)
+  4. Experience (most recent first)
+  5. Education
+  6. Certifications & Credentials (if relevant)
+  7. Projects (optional, for junior developers or career changers)
+
+2. HEADER FORMAT
+- Name: Large, bold, centered or left-aligned
+- Contact info: Email, phone, city/state (don't list full address for privacy)
+- Links: GitHub profile, LinkedIn, portfolio website
+- ✓ CORRECT:
+  John Smith
+  john.smith@email.com | (555) 123-4567 | github.com/johnsmith | linkedin.com/in/johnsmith
+- ✗ AVOID: Personal address, social media links, photo (unless specifically requested for design roles)
+
+3. EXPERIENCE SECTION FORMATTING
+- Company Name | Job Title | Location | Dates (mm/yyyy format)
+- 3-5 bullet points per role, ordered by impact (most impressive first)
+- Use consistent verb tense: past tense for previous roles, present tense for current role
+- Indent bullets consistently
+- Example:
+  Acme Tech | Senior Software Engineer | San Francisco, CA | Jan 2022 - Present
+  • Built real-time data pipeline processing 2M events/day, reducing latency by 70%
+  • Led migration from EC2 to Lambda, saving $200K annually in infrastructure costs
+  • Mentored 3 junior engineers; 2 promoted to mid-level positions
+
+4. FONT & READABILITY
+- Use clean, professional fonts: Arial, Calibri, Times New Roman, or similar
+- Font size: 10-12pt for body text, 12-14pt for section headers
+- Line spacing: 1.0 or 1.15 (tight but readable)
+- Margins: 0.5-1 inch on all sides
+- Use bold for emphasis (company names, job titles, key metrics)
+- Use italics sparingly (avoid excessive formatting)
+- ✗ AVOID: Fancy fonts (Comic Sans, decorative), unusual colors, inconsistent formatting
+
+5. LENGTH GUIDELINES
+- 1 page: Entry-level, recent graduates (0-3 years experience)
+- 1-2 pages: Mid-level professionals (3-7 years experience)
+- 2 pages: Senior professionals (7+ years), can't condense without losing key accomplishments
+- ✗ AVOID: 3+ pages (outdated rule, but keep it concise)
+
+6. WHITESPACE & VISUAL HIERARCHY
+- Use whitespace effectively; don't cram text to fill the page
+- Section headers should be visually distinct (bold, slightly larger, or underlined)
+- Consistent indentation for bullets and sub-items
+- Start with most impressive experience; earlier jobs can be condensed
+- Remove jobs older than 10-15 years unless critically relevant
+
+7. ATS-FRIENDLY FORMATTING
+- ATS systems parse PDF and plain text resumes; avoid complex formatting
+- ✓ COMPATIBLE:
+  * Simple columns (2-column layouts work)
+  * Standard bullet points (•, -, *)
+  * No text boxes or graphics embedded
+  * Simple headers without decorative lines
+- ✗ INCOMPATIBLE:
+  * Tables with hidden text
+  * Columns that ATS can't read
+  * Images with embedded text
+  * Decorative graphics
+  * Unusual fonts that don't convert to plain text
+
+8. DATE FORMAT CONSISTENCY
+- Use consistent date format throughout: "Jan 2022" or "01/2022", not mixing "January 2022" and "01/2022"
+- Use "Present" for current role, or current month/year
+- Always show at least month and year, not just year
+
+9. SECTION-SPECIFIC FORMATTING:
+
+Technical Skills:
+- Group by category: Languages, Frameworks, Databases, Cloud, Tools
+- Use commas to separate items in each category
+- Example:
+  Technical Skills:
+  • Languages: Python, JavaScript, Java, SQL, Go
+  • Frameworks: React, Django, FastAPI, Spring Boot
+  • Cloud: AWS (Lambda, S3, RDS), Google Cloud, Azure
+  • Tools: Docker, Kubernetes, Git, Jenkins, Datadog
+
+Education:
+- Degree | University | Graduation Date | GPA (if 3.5+)
+- Include relevant coursework or honors if no relevant experience
+- Example:
+  B.S. Computer Science | State University | May 2020 | GPA: 3.7
+
+Certifications:
+- Certification Name | Issuing Organization | Date | (Expiration if applicable)
+- Example:
+  AWS Certified Solutions Architect – Professional | Amazon Web Services | March 2023
+
+10. CONSISTENCY IS KEY
+- Same formatting for all job entries (same date format, same indentation, same bullet style)
+- Same spacing between sections
+- Headers all bold or all underlined, not mixed
+- Consistency signals attention to detail
+
+COMMON MISTAKES:
+
+❌ Using different fonts or inconsistent formatting
+❌ Crowding text with large margins or tiny fonts (hard to read)
+❌ Using complex layouts that ATS can't parse
+❌ Dates in different formats throughout ("Jan 2022" vs "1/2022" vs "January 2022")
+❌ Graphics, text boxes, or tables that disrupt text flow
+❌ Excessive use of color or decorative elements (looks unprofessional)
+❌ Too much or too little whitespace
+❌ Changing font sizes inconsistently
+
+ACTION ITEMS FOR RESUME OPTIMIZATION:
+
+1. Choose a consistent font and size; apply to entire resume
+2. Standardize all dates to one format (mm/yyyy recommended)
+3. Create consistent spacing between sections (e.g., 12pt before headers, 6pt after)
+4. Ensure all bullet points use the same symbol
+5. Make all job entries follow the same format: Company | Title | Location | Dates
+6. Review margins (0.5-1 inch recommended)
+7. Remove any graphics, text boxes, or complex formatting
+8. Use bold consistently for emphasis (job titles, company names, key achievements)
+9. Test readability: can you scan the resume in 6 seconds and find key info?
+10. Save and test in PDF format to ensure ATS compatibility (if submitting via ATS)
+11. Proof for typos, inconsistent capitalization, or formatting breaks

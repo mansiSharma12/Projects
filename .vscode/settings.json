@@ -1,0 +1,5 @@
+{
+  "github.copilot.chat.rateLimitAutoSwitchToAuto": true,
+  "github.copilot.chat.scopeSelection": true,
+  "git.ignoreLimitWarning": true
+}

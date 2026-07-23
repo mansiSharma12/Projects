@@ -1,0 +1,46 @@
+# LLM Orchestration & State Management
+langgraph==0.1.9
+langchain==0.2.0
+langchain-core==0.2.0
+
+# NVIDIA NIM Integration
+langchain-nvidia-ai-endpoints==0.1.5
+requests==2.31.0
+
+# Vector Store & Embeddings
+faiss-cpu==1.8.0
+sentence-transformers==2.2.2
+
+# PDF Processing
+pypdf==4.3.1
+pdfplumber==0.10.3
+
+# Data Models & Validation
+pydantic==2.7.0
+pydantic-settings==2.2.0
+
+# Utilities
+python-dotenv==1.0.0
+tenacity==8.2.3  # Retry logic
+tqdm==4.66.1  # Progress bars
+
+# Async Support
+aiohttp==3.9.1
+asyncio-contextmanager==1.0.1
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+colorlog==6.8.0
+
+# Testing & Development
+pytest==7.4.3
+pytest-asyncio==0.23.2
+pytest-cov==4.1.0
+black==23.12.0
+isort==5.13.2
+flake8==6.1.0
+mypy==1.7.1
+
+# Optional: Web API (FastAPI, if you want a REST endpoint later)
+# fastapi==0.109.0
+# uvicorn==0.27.0
